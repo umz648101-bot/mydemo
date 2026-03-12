@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Week 8 Demo - XSS</title>
+</head>
+<body>
+  <header>
+    <h1 style="color: blue; background-color: aqua; text-align: center;" >Enter your name test</h1>
+  </header>
+  <section>
+    <!-- action = "/submit" means sending form data to Flask rout /submit -->
+    <form action="/submit" method="POST">
+      <input type = "text" name = "username" placeholder="Type here">
+      <button type="submit">Submit</button>
+    </form>
+    <hr />
+    <h3>Output:</h3>
+    <p id = "output"> Your result will be shown here</p>
+  </section>
+</body>
+</html>
+
+<!-- <script>
+    document.body.style.backgroundColor = "red";
+    alert("Hacked!")
+</script> -->
