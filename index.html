@@ -1,20 +1,26 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>JS Demo 6</title>
+  <title>Week 8 Demo - XSS</title>
 </head>
 <body>
-    <header>
-        <h1>JS changes CSS style</h1>
-    </header>
-    <section>
-    <p id="p_demo6">Click the button below to change my color</p>
-    <button onclick="document.getElementById('p_demo6').style.color='red'"> Click me </button>
-<!-- <button> onclick = " <document class="getelementbyid"> ('p_demo6').style.backgroundcolor</document></button> -->
-    <button onclick="document.getElementById('p_demo6').style.backgroundColor='blue'">click me ....</button>
-    </section>
-    <footer>
-        <p>A paragraph example in footer</p>
-    </footer>
+  <header>
+    <h1 style="color: blue; background-color: aqua; text-align: center;" >Enter your name test</h1>
+  </header>
+  <section>
+    <!-- action = "/submit" means sending form data to Flask rout /submit -->
+    <form action="/submit" method="POST">
+      <input type = "text" name = "username" placeholder="Type here">
+      <button type="submit">Submit</button>
+    </form>
+    <hr />
+    <h3>Output:</h3>
+    <p id = "output"> Your result will be shown here</p>
+  </section>
 </body>
 </html>
+
+<!-- <script>
+    document.body.style.backgroundColor = "red";
+    alert("Hacked!")
+</script> -->
